@@ -6,3 +6,29 @@ line_detector_node:
     dark_threshold: 95
     min_contour_area: 250.0
     publish_debug_image: true
+
+pid_controller_node:
+  ros__parameters:
+    control_rate_hz: 30.0
+    kp: 2.0
+    ki: 0.05
+    kd: 0.25
+    integral_limit: 0.6
+    derivative_alpha: 0.35
+    base_speed: 0.34
+    min_speed: 0.12
+    speed_error_gain: 0.85
+    max_angular_speed: 2.2
+    gap_error_threshold: 0.28
+    gap_coast_speed: 0.25
+    gap_coast_time: 1.25
+    search_angular_speed: 0.90
+    search_linear_speed: 0.04
+    search_timeout: 4.0
+    vision_timeout: 0.50
+
+telemetry_logger_node:
+  ros__parameters:
+    output_dir: "/ros2_ws/output"
+    sample_rate_hz: 20.0
+    save_interval_sec: 5.0

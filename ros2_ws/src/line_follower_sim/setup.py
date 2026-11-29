@@ -42,6 +42,8 @@ setup(
     entry_points={
         'console_scripts': [
             'line_detector = line_follower_sim.line_detector_node:main',
+            'pid_controller = line_follower_sim.pid_controller_node:main',
+            'telemetry_logger = line_follower_sim.telemetry_logger_node:main',
         ],
     },
 )
