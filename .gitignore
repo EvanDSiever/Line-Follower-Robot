@@ -13,6 +13,7 @@ __pycache__/
 # Simulation telemetry raw outputs (keep docs/images tracked)
 output/*.csv
 output/*.log
+output/*.png
 
 # Gazebo / ROS runtime logs
 .ros/

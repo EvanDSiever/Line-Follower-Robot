@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="diagnostic_track">
+    <static>true</static>
+    <pose>0 0 0 0 0 0</pose>
+    <link name="track_link">
+      <collision name="track_collision">
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>10.0 10.0</size>
+          </plane>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>100</mu>
+              <mu2>50</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="track_visual">
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>10.0 10.0</size>
+          </plane>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://diagnostic_track/materials/scripts</uri>
+            <uri>model://diagnostic_track/materials/textures</uri>
+            <name>DiagnosticTrack/Surface</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

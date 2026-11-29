@@ -1,0 +1,18 @@
+material DiagnosticTrack/Surface
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.92 0.92 0.92 1.0
+      diffuse 0.92 0.92 0.92 1.0
+      specular 0.05 0.05 0.05 1.0
+      texture_unit
+      {
+        texture diagnostic_track.png
+        filtering anisotropic
+        max_anisotropy 8
+      }
+    }
+  }
+}
