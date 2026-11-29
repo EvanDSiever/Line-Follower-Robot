@@ -1,0 +1,8 @@
+line_detector_node:
+  ros__parameters:
+    camera_topic: "/camera/image_raw"
+    roi_top_ratio: 0.50
+    roi_bottom_ratio: 0.92
+    dark_threshold: 95
+    min_contour_area: 250.0
+    publish_debug_image: true
