@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <material name="chassis_blue">
+    <color rgba="0.12 0.38 0.72 1.0"/>
+  </material>
+
+  <material name="accent_orange">
+    <color rgba="0.93 0.45 0.12 1.0"/>
+  </material>
+
+  <material name="tire_black">
+    <color rgba="0.12 0.12 0.14 1.0"/>
+  </material>
+
+  <material name="hub_silver">
+    <color rgba="0.75 0.78 0.82 1.0"/>
+  </material>
+
+  <material name="mast_dark">
+    <color rgba="0.22 0.24 0.28 1.0"/>
+  </material>
+
+  <material name="lens_cyan">
+    <color rgba="0.10 0.75 0.85 1.0"/>
+  </material>
+
+</robot>
