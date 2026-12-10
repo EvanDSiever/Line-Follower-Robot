@@ -24,3 +24,6 @@ output/*.png
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Personal study guide (kept local only)
+docs/Line_Follower_Project_Guide.pdf
